@@ -1,49 +1,49 @@
-# stock-machine
+# STOCKMACHINE Marketing Site
 
 [![AI Ready](https://img.shields.io/badge/AI--Ready-yes-brightgreen?style=flat)](https://github.com/johnpapa/ai-ready)
 
-This template should help get you started developing with Vue 3 in Vite.
+Vue 3 and Vite marketing site for STOCKMACHINE: product pages, pricing and
+download links. Production: `https://www.stockmachine.online` (GitHub Pages; keep
+the `CNAME` file).
 
-## Product claim baseline
+The app itself is at `https://app.stockmachine.online`. The full feature matrix,
+plan limits and MVP status are in [`../MVP.md`](../MVP.md) in the StockMachine
+workspace folder.
 
-- Appwrite provides account identity; StockMachine domain data is stored by the
-  VPS backend in SQLite.
-- Windows and Linux installers are published by `stockmachine-desktop` GitHub
-  Releases, and Android APKs by `stockmachine-mobile` GitHub Releases.
-- The site does not promise managed-cloud durability or managed backups.
+## What the site promises
 
-## Recommended IDE Setup
+- Accounts and inventory data are stored by the VPS backend; the site does not
+  promise managed-cloud durability or managed backups.
+- Windows and Linux installers come from `stockmachine-desktop` GitHub Releases,
+  Android APKs from `stockmachine-mobile` GitHub Releases.
+- Plan prices and limits on the pricing page (`src/components/PricingView.vue`)
+  must match the backend's `src/common/constants/plans.ts` and the Plans table
+  in `MVP.md`. Some paid-plan items listed there are not built yet (CSV export on
+  web, PDF reports, team member administration); fix the page or the product
+  before charging for them.
 
-[VSCode](https://code.visualstudio.com/) + [Volar](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+## Setup
 
-## Customize configuration
-
-See [Vite Configuration Reference](https://vitejs.dev/config/).
-
-## Project Setup
-
-```sh
-npm install
-```
-
-### Compile and Hot-Reload for Development
-
-```sh
+```bash
+npm ci
 npm run dev
 ```
 
-### Compile and Minify for Production
+## Validation
 
-```sh
+```bash
+npm test
 npm run build
 ```
 
-### Lint with [ESLint](https://eslint.org/)
+## Deployment
 
-```sh
-npm run lint
-```
+Pushing to `master` runs `.github/workflows/node.js.yml`, which builds the site
+and publishes it to GitHub Pages.
 
 ## Contributing
 
-Fork the repository, create a focused branch, install with `npm ci`, and run `npm run build` before opening a pull request. Keep the site limited to marketing, pricing, and download content; preserve responsive behavior and the `CNAME`; and coordinate plan, release-link, or user-facing content changes with the relevant STOCKMACHINE repositories.
+Create a focused branch and keep the site limited to marketing, pricing and
+download content. Preserve the responsive layout and the `CNAME`, and change
+plan, price or release-link content together with the backend constants, the
+apps and `MVP.md`.
