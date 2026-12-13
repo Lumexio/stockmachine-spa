@@ -72,14 +72,14 @@
           <span class="price-amount">$11.99</span>
           <span class="price-period">Solo / $19.99 Org</span>
         </div>
-        <p class="pricing-card__tagline">Maximum capacity with PDF Reports & Team Admin.</p>
+        <p class="pricing-card__tagline">Maximum capacity with Team Admin.</p>
         <ul class="pricing-card__features">
           <li><span class="check">✓</span> 10 Locations</li>
           <li><span class="check">✓</span> Up to 500 Products</li>
           <li><span class="check">✓</span> Up to 50 Team Accounts</li>
           <li><span class="check">✓</span> Team Member Administration</li>
           <li><span class="check">✓</span> VPS-managed multi-location storage</li>
-          <li><span class="check">✓</span> CSV, JSON, Excel & PDF Reports</li>
+          <li><span class="check">✓</span> CSV, JSON & Excel Import/Export</li>
         </ul>
         <div class="pricing-cta-group">
           <button
