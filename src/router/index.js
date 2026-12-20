@@ -1,33 +1,15 @@
 import { createRouter, createWebHistory } from 'vue-router'
+import HomePage from '../pages/HomePage.vue'
 
-// Import your components
-import Home from '@/components/HomeComponent.vue'
-// import About from '../views/About.vue'
-
-// Define routes
-const routes = [
-  {
-    path: '/',
-    name: 'Home',
-    component: Home
-  },
-  {
-    path: '/download',
-    name: 'Download',
-    component: () => import('@/components/DownloadView.vue')
-  },
-  {
-    path: '/pricing',
-    name: 'Pricing',
-    component: () => import('@/components/PricingView.vue')
-  }
-  // Add more routes as needed
+export const routes = [
+  { path: '/', name: 'Home', component: HomePage },
+  { path: '/pricing', name: 'Pricing', component: () => import('../pages/PricingPage.vue') },
+  { path: '/download', name: 'Download', component: () => import('../pages/DownloadPage.vue') },
+  { path: '/:pathMatch(.*)*', redirect: '/' },
 ]
 
-// Create router instance
-const router = createRouter({
+export default createRouter({
   history: createWebHistory(),
-  routes
+  routes,
+  scrollBehavior: () => ({ top: 0 }),
 })
-
-export default router

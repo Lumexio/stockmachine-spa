@@ -6,10 +6,11 @@ This Vue 3/Vite application is the public STOCKMACHINE marketing, pricing, and d
 
 ## Structure
 
-- `src/components/`: landing, pricing, download, navigation, footer, and cards.
+- `src/pages/`: home (with the stock board demo), pricing and download pages.
+- `src/components/`: top bar, footer, `Window` panel and the `StockBoard` demo.
+- `src/i18n.js` and `src/locales/`: `en`, `es`, `fr`, `ja` and `ru`; `locales.spec.js` checks parity.
 - `src/router/index.js`: public route registration.
-- `src/stores/theme.js`: persisted theme selection.
-- `src/assets/`: global CSS, theme tokens, and bundled images.
+- `src/assets/main.css`: the CPM tokens and components (same family as merchantgo.store).
 - `public/`: root-served static assets.
 - `CNAME`: custom GitHub Pages domain; do not remove.
 
@@ -29,9 +30,10 @@ The deployment workflow currently uses Node 20.
 
 - Keep the bundle lightweight and do not add inventory or authenticated application logic.
 - Add pages as lazy-loaded routes in `src/router/index.js`.
-- Use the existing CSS custom properties and all eight `[data-theme]` schemes.
+- Use the CSS custom properties in `src/assets/main.css`; the site has one paper theme, like the other CPM sites.
+- Every visible string goes through `src/locales/` in all five languages.
 - Maintain responsive layouts and accessible controls.
-- Keep pricing and plan descriptions aligned with backend enforcement and all clients.
+- Keep pricing and plan descriptions aligned with `stockmachine-backend/src/common/constants/plans.ts` and all clients (`PricingPage.spec.js` pins them).
 - Verify download links against desktop/mobile release outputs.
 
 ## CI/CD and documentation
