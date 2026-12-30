@@ -275,3 +275,8 @@ a { color: var(--red-ink); }
 }
 /* ds-allow-hardcode:end */
 .board-sum { width: 100%; border: var(--line); }
+
+/* Legal pages: one readable column of plain sections. */
+.legal { display: grid; gap: 18px; max-width: 72ch; }
+.legal h2 { font-size: var(--step-1); margin-bottom: 6px; }
+.legal p { overflow-wrap: anywhere; }

@@ -1,4 +1,7 @@
+import legal from './legal/ru.js'
+
 export default {
+  "legal": legal,
   "nav": {
     "label": "Основное",
     "home": "Главная",
