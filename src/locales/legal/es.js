@@ -2,9 +2,9 @@
 export default {
   privacyLink: 'Aviso de privacidad',
   termsLink: 'Términos del servicio',
-  updated: 'Última actualización: 30 de diciembre de 2026',
   privacy: {
     title: 'Aviso de privacidad',
+    updated: 'Última actualización: 30 de diciembre de 2026',
     sections: [
       { h: 'Responsable', p: 'StockMachine es el nombre comercial de una persona física con domicilio en Ciudad Juárez, Chihuahua, México, responsable de tus datos personales conforme a la Ley Federal de Protección de Datos Personales en Posesión de los Particulares (LFPDPPP). Contacto: {email}.' },
       { h: 'Qué datos recabamos', p: 'De las cuentas: nombre, correo, contraseña cifrada (hash), foto de perfil opcional, tu rol y tu plan. De tu negocio: productos y sus fotos, categorías, proveedores y sus datos de contacto, racks, estantes, ubicaciones, niveles de stock y el historial de cada movimiento de inventario con quién lo hizo. Si activas las alertas de stock bajo en la app de Android, un token de notificaciones de tu dispositivo. Este sitio no usa cookies ni analítica; solo recuerda en tu navegador el idioma que elegiste.' },
@@ -17,6 +17,7 @@ export default {
   },
   terms: {
     title: 'Términos del servicio',
+    updated: 'Última actualización: 29 de diciembre de 2026',
     sections: [
       { h: 'El servicio', p: 'StockMachine es un software de inventario para pequeños negocios: apps web, Windows, Linux y Android. Al crear una cuenta aceptas estos términos y el Aviso de privacidad.' },
       { h: 'Tu cuenta', p: 'Eres responsable de tu cuenta y de los miembros del equipo que invites. Mantén tu contraseña en privado y avísanos a {email} si crees que alguien más la está usando.' },
