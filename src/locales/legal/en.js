@@ -2,7 +2,7 @@
 export default {
   privacyLink: 'Privacy Policy',
   termsLink: 'Terms of Service',
-  updated: 'Last updated: December 29, 2026',
+  updated: 'Last updated: December 30, 2026',
   privacy: {
     title: 'Privacy Policy',
     sections: [
