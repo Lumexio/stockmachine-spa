@@ -1,4 +1,7 @@
+import legal from './legal/ja.js'
+
 export default {
+  "legal": legal,
   "nav": {
     "label": "メイン",
     "home": "ホーム",
