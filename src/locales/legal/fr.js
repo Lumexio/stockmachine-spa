@@ -2,9 +2,9 @@
 export default {
   privacyLink: 'Politique de confidentialité',
   termsLink: 'Conditions d’utilisation',
-  updated: 'Dernière mise à jour : 29 décembre 2026',
   privacy: {
     title: 'Politique de confidentialité',
+    updated: 'Dernière mise à jour : 30 décembre 2026',
     sections: [
       { h: 'Responsable', p: 'StockMachine est le nom commercial d’une personne physique (persona física) établie à Ciudad Juárez, Chihuahua, Mexique, responsable de vos données personnelles au sens de la loi fédérale mexicaine sur la protection des données personnelles détenues par les particuliers (LFPDPPP). Contact : {email}.' },
       { h: 'Ce que nous collectons', p: 'Pour les comptes : nom, e-mail, mot de passe haché, photo de profil facultative, votre rôle et votre offre. Pour votre entreprise : produits et leurs photos, catégories, fournisseurs et leurs coordonnées, racks, étagères, emplacements, niveaux de stock et l’historique de chaque mouvement de stock avec son auteur. Si vous activez les alertes de stock bas dans l’application Android, un jeton de notification de votre appareil. Ce site n’utilise ni cookies ni outils d’analyse ; il mémorise seulement votre choix de langue dans votre navigateur.' },
@@ -17,6 +17,7 @@ export default {
   },
   terms: {
     title: 'Conditions d’utilisation',
+    updated: 'Dernière mise à jour : 29 décembre 2026',
     sections: [
       { h: 'Le service', p: 'StockMachine est un logiciel d’inventaire pour les petites entreprises : applications web, Windows, Linux et Android. En créant un compte, vous acceptez ces conditions et la Politique de confidentialité.' },
       { h: 'Votre compte', p: 'Vous êtes responsable de votre compte et des membres de l’équipe que vous invitez. Gardez votre mot de passe privé et prévenez-nous à {email} si vous pensez que quelqu’un d’autre l’utilise.' },

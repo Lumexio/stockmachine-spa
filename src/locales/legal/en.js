@@ -2,9 +2,9 @@
 export default {
   privacyLink: 'Privacy Policy',
   termsLink: 'Terms of Service',
-  updated: 'Last updated: December 29, 2026',
   privacy: {
     title: 'Privacy Policy',
+    updated: 'Last updated: December 30, 2026',
     sections: [
       { h: 'Who is responsible', p: 'StockMachine is the trade name of an individual (persona física) based in Ciudad Juárez, Chihuahua, Mexico, who is responsible for your personal data under Mexico’s Federal Law on the Protection of Personal Data Held by Private Parties (LFPDPPP). Contact: {email}.' },
       { h: 'What we collect', p: 'For accounts: name, email, a hashed password, an optional profile photo, your role and your plan. For your business: products and their photos, categories, suppliers and their contact details, racks, shelves, locations, stock levels and the history of every stock movement with who made it. If you turn on low-stock alerts in the Android app, a push token for your device. This website uses no cookies or analytics; it only remembers your language choice in your browser.' },
@@ -17,6 +17,7 @@ export default {
   },
   terms: {
     title: 'Terms of Service',
+    updated: 'Last updated: December 29, 2026',
     sections: [
       { h: 'The service', p: 'StockMachine is inventory software for small businesses: web, Windows, Linux and Android apps. By creating an account you accept these terms and the Privacy Policy.' },
       { h: 'Your account', p: 'You are responsible for your account and for the team members you invite. Keep your password private and tell us at {email} if you think someone else is using it.' },

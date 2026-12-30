@@ -24,6 +24,11 @@ describe('legal pages', () => {
     }
   })
 
+  it('dates each document on its own', () => {
+    expect(mount(LegalPage, { props: { page: 'privacy' } }).text()).toContain('December 30, 2026')
+    expect(mount(LegalPage, { props: { page: 'terms' } }).text()).toContain('December 29, 2026')
+  })
+
   it('shows the terms in the chosen language', () => {
     setLang('es')
     expect(mount(LegalPage, { props: { page: 'terms' } }).text()).toContain('Términos del servicio')
