@@ -6,7 +6,7 @@ This Vue 3/Vite application is the public STOCKMACHINE marketing, pricing, and d
 
 ## Structure
 
-- `src/pages/`: home (with the stock board demo), pricing and download pages.
+- `src/pages/`: home (with the stock board demo), pricing, download, and the privacy and terms pages (`LegalPage.vue`, text in `src/locales/legal/`). Keep the legal text aligned with what the backend stores and which services it calls.
 - `src/components/`: top bar, footer, `Window` panel and the `StockBoard` demo.
 - `src/i18n.js` and `src/locales/`: `en`, `es`, `fr`, `ja` and `ru`; `locales.spec.js` checks parity.
 - `src/router/index.js`: public route registration.
