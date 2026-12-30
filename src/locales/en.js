@@ -1,4 +1,7 @@
+import legal from './legal/en.js'
+
 export default {
+  "legal": legal,
   "nav": {
     "label": "Main",
     "home": "Home",
