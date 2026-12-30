@@ -17,6 +17,13 @@ describe('legal pages', () => {
     expect(text).not.toContain('{email}')
   })
 
+  it('names Google Fonts in every language', () => {
+    for (const code of ['en', 'es', 'fr', 'ja', 'ru']) {
+      setLang(code)
+      expect(mount(LegalPage, { props: { page: 'privacy' } }).text(), code).toContain('Google Fonts')
+    }
+  })
+
   it('shows the terms in the chosen language', () => {
     setLang('es')
     expect(mount(LegalPage, { props: { page: 'terms' } }).text()).toContain('Términos del servicio')
