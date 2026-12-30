@@ -2,7 +2,7 @@
 export default {
   privacyLink: 'Politique de confidentialité',
   termsLink: 'Conditions d’utilisation',
-  updated: 'Dernière mise à jour : 29 décembre 2026',
+  updated: 'Dernière mise à jour : 30 décembre 2026',
   privacy: {
     title: 'Politique de confidentialité',
     sections: [

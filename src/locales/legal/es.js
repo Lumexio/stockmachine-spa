@@ -2,7 +2,7 @@
 export default {
   privacyLink: 'Aviso de privacidad',
   termsLink: 'Términos del servicio',
-  updated: 'Última actualización: 29 de diciembre de 2026',
+  updated: 'Última actualización: 30 de diciembre de 2026',
   privacy: {
     title: 'Aviso de privacidad',
     sections: [

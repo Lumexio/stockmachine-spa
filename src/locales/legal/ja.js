@@ -2,7 +2,7 @@
 export default {
   privacyLink: 'プライバシーポリシー',
   termsLink: '利用規約',
-  updated: '最終更新日：2026年12月29日',
+  updated: '最終更新日：2026年12月30日',
   privacy: {
     title: 'プライバシーポリシー',
     sections: [
