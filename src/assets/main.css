@@ -275,3 +275,6 @@ a { color: var(--red-ink); }
 }
 /* ds-allow-hardcode:end */
 .board-sum { width: 100%; border: var(--line); }
+
+/* Monthly / yearly switch above the plans; wraps on narrow screens. */
+.billing-switch { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin-bottom: 24px; }

@@ -82,8 +82,12 @@ export default {
   },
   "pricing": {
     "title": "Planes simples. Empieza gratis.",
-    "intro": "Mejora cuando necesites más ubicaciones, productos o personas. Precios en dólares estadounidenses al mes.",
+    "intro": "Mejora cuando necesites más ubicaciones, productos o personas. Precios en dólares estadounidenses; paga al año y llévate dos meses gratis.",
     "perMonth": "/mes",
+    "perYear": "/año",
+    "monthly": "Mensual",
+    "yearly": "Anual",
+    "yearlySave": "2 meses gratis",
     "solo": "Solo",
     "team": "Team",
     "soloTeam": "{solo} individual, {team} para un equipo",
@@ -97,7 +101,7 @@ export default {
         "tagline": "Para probarlo y para tiendas muy pequeñas.",
         "features": [
           "1 ubicación",
-          "Hasta 50 productos",
+          "Hasta 100 productos",
           "1 usuario",
           "Funciona en este dispositivo sin cuenta en la nube",
           "Sincroniza entre dispositivos con tu propio Google Drive",
@@ -108,9 +112,9 @@ export default {
         "name": "Pro",
         "tagline": "Para tiendas que crecen, con pocas personas.",
         "features": [
-          "5 ubicaciones",
-          "Hasta 150 productos",
-          "Hasta 15 cuentas en Team",
+          "3 ubicaciones",
+          "Hasta 1,000 productos",
+          "Hasta 10 cuentas en Team",
           "Web, escritorio y Android sincronizados en nuestros servidores",
           "Importa y exporta CSV, JSON y Excel"
         ]
@@ -120,7 +124,7 @@ export default {
         "tagline": "Para varias ubicaciones y equipos más grandes.",
         "features": [
           "10 ubicaciones",
-          "Hasta 500 productos",
+          "Hasta 5,000 productos",
           "Hasta 50 cuentas en Team",
           "Administración de miembros del equipo",
           "Reportes PDF",
