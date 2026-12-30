@@ -85,8 +85,12 @@ export default {
   },
   "pricing": {
     "title": "Des offres simples. Commencez gratuitement.",
-    "intro": "Passez à l’offre supérieure quand il vous faut plus de sites, de produits ou de collègues. Prix en dollars américains par mois.",
+    "intro": "Passez à l’offre supérieure quand il vous faut plus de sites, de produits ou de collègues. Prix en dollars américains ; payez à l’année et obtenez deux mois offerts.",
     "perMonth": "/mois",
+    "perYear": "/an",
+    "monthly": "Mensuel",
+    "yearly": "Annuel",
+    "yearlySave": "2 mois offerts",
     "solo": "Solo",
     "team": "Team",
     "soloTeam": "{solo} en solo, {team} pour une équipe",
@@ -100,7 +104,7 @@ export default {
         "tagline": "Pour essayer et pour les très petites boutiques.",
         "features": [
           "1 site",
-          "Jusqu’à 50 produits",
+          "Jusqu’à 100 produits",
           "1 utilisateur",
           "Fonctionne sur cet appareil sans compte cloud",
           "Synchronisation entre appareils via votre propre Google Drive",
@@ -111,9 +115,9 @@ export default {
         "name": "Pro",
         "tagline": "Pour les boutiques qui grandissent, avec quelques personnes.",
         "features": [
-          "5 sites",
-          "Jusqu’à 150 produits",
-          "Jusqu’à 15 comptes avec Team",
+          "3 sites",
+          "Jusqu’à 1 000 produits",
+          "Jusqu’à 10 comptes avec Team",
           "Web, bureau et Android synchronisés sur nos serveurs",
           "Import et export CSV, JSON et Excel"
         ]
@@ -123,7 +127,7 @@ export default {
         "tagline": "Pour plusieurs sites et des équipes plus grandes.",
         "features": [
           "10 sites",
-          "Jusqu’à 500 produits",
+          "Jusqu’à 5 000 produits",
           "Jusqu’à 50 comptes avec Team",
           "Gestion des membres de l’équipe",
           "Rapports PDF",
