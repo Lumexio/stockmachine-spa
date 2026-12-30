@@ -8,6 +8,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Added
 
+- Privacy Policy (`/privacy`) and Terms of Service (`/terms`) in all five languages, linked from the footer. Text lives in `src/locales/legal/`.
+
 - AI contributor guidance, pull-request validation, Copilot setup, community templates, and contribution onboarding.
 - Dependabot updates for npm packages and GitHub Actions.
 
