@@ -16,7 +16,7 @@ const doc = computed(() => t.value.legal[props.page])
     <Window :id="`legal-${page}`" :title="doc.title">
       <article class="legal">
         <h1 class="page-title">{{ doc.title }}</h1>
-        <p class="page-note">{{ t.legal.updated }}</p>
+        <p class="page-note">{{ doc.updated }}</p>
         <section v-for="section in doc.sections" :key="section.h">
           <h2>{{ section.h }}</h2>
           <p>{{ fill(section.p, { email: SUPPORT_EMAIL }) }}</p>
