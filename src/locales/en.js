@@ -16,6 +16,9 @@ export default {
     "ctaFree": "Start free",
     "ctaPricing": "Compare plans",
     "freeNote": "Free for one location and up to 50 products. No card needed.",
+    "merchantgoTitle": "works-with-merchantgo.txt",
+    "merchantgoBody": "Run a restaurant or bar? On Pro and Max, connect the MerchantGo register and every paid order takes its ingredients out of StockMachine, refunds put them back, and dishes you can no longer make show as sold out at the register.",
+    "merchantgoCta": "Learn about MerchantGo",
     "featuresTitle": "what-it-does.txt",
     "features": [
       {
