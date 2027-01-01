@@ -16,6 +16,9 @@ export default {
     "ctaFree": "無料で始める",
     "ctaPricing": "プランを比較",
     "freeNote": "1拠点・50商品まで無料。カードは不要です。",
+    "merchantgoTitle": "merchantgo-連携.txt",
+    "merchantgoBody": "飲食店やバーを運営していますか？Pro と Max では MerchantGo レジと接続すると、支払い済みの注文ごとに材料が StockMachine から差し引かれ、返金で戻り、作れなくなった料理はレジで売り切れと表示されます。",
+    "merchantgoCta": "MerchantGo について",
     "featuresTitle": "features.txt",
     "features": [
       {
