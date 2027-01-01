@@ -16,6 +16,9 @@ export default {
     "ctaFree": "Empezar gratis",
     "ctaPricing": "Comparar planes",
     "freeNote": "Gratis para una ubicación y hasta 50 productos. Sin tarjeta.",
+    "merchantgoTitle": "funciona-con-merchantgo.txt",
+    "merchantgoBody": "¿Tienes un restaurante o bar? En Pro y Max, conecta la caja MerchantGo: cada orden pagada descuenta sus ingredientes de StockMachine, los reembolsos los regresan y los platillos que ya no puedes preparar aparecen agotados en la caja.",
+    "merchantgoCta": "Conoce MerchantGo",
     "featuresTitle": "que-hace.txt",
     "features": [
       {

@@ -39,5 +39,12 @@ const { t } = useI18n()
         </div>
       </div>
     </Window>
+
+    <Window id="merchantgo" :title="t.home.merchantgoTitle">
+      <p class="page-intro">{{ t.home.merchantgoBody }}</p>
+      <div class="hero-actions">
+        <a class="btn" href="https://merchantgo.store">{{ t.home.merchantgoCta }}</a>
+      </div>
+    </Window>
   </div>
 </template>

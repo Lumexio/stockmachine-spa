@@ -16,6 +16,9 @@ export default {
     "ctaFree": "Начать бесплатно",
     "ctaPricing": "Сравнить тарифы",
     "freeNote": "Бесплатно для одной точки и до 50 товаров. Без карты.",
+    "merchantgoTitle": "работает-с-merchantgo.txt",
+    "merchantgoBody": "У вас ресторан или бар? На Pro и Max подключите кассу MerchantGo: каждый оплаченный заказ списывает ингредиенты в StockMachine, возвраты возвращают их, а блюда, которые уже не из чего готовить, на кассе отмечаются как «нет в наличии».",
+    "merchantgoCta": "Подробнее о MerchantGo",
     "featuresTitle": "vozmozhnosti.txt",
     "features": [
       {
